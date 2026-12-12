@@ -7,7 +7,7 @@ Author: Habiba Ahmed Mohamed (Student ID 24030124)
 
 S. Polat, M. Selcuk-Simsek, I. Cicekli, **"A Modified Earley Parser for Huge Natural Language Grammars"**,
 *Research in Computing Science* 117 (2016), pp. 23-35, Hacettepe University.
-Link / DOI: *(add the journal page link or DOI here)*
+Link / DOI: https://doi.org/10.13053/rcs-117-1-2
 
 ## Problem
 
