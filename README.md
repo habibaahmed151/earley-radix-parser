@@ -1,6 +1,7 @@
 # Modified Earley Parser (radix-tree rule storage) in Python
 
 CS311: Introduction to Theoretical Computer Science, Individual Final Project (Phase 2)
+
 Author: Habiba Ahmed Mohamed (Student ID 24030124)
 
 ## Paper
