@@ -1,0 +1,43 @@
+$ python earley_radix.py --tests
+test                               expected standard  radix  items(std/radix)
+parens ok                              True     True   True  29/22  PASS
+parens empty                           True     True   True  2/1  PASS
+parens bad                            False    False  False  15/11  PASS
+left-recursion ok                      True     True   True  10/9  PASS
+left-recursion bad                    False    False  False  5/4  PASS
+ambiguous ok                           True     True   True  34/30  PASS
+epsilon: only c                        True     True   True  9/7  PASS
+epsilon: a b c                         True     True   True  20/16  PASS
+epsilon: b c                           True     True   True  11/9  PASS
+epsilon: a a c                         True     True   True  21/17  PASS
+epsilon: b b c                        False    False  False  10/8  PASS
+paper Table 2: black car               True     True   True  11/3  PASS
+paper Table 2: black car comes         True     True   True  12/4  PASS
+paper Table 2: red car                False    False  False  6/2  PASS
+ALL TESTS PASSED
+
+$ python earley_radix.py --demo
+Paper Fig. 3 example: grammar of Table 2, input 'black car'
+accepted: True | chart items: 3
+nullable set of epsilon grammar: ['A', 'B']
+
+$ python earley_radix.py --bench
+  rules  std time(s)  radix time(s)  std items  radix items
+    100       0.0001         0.0000        106            6
+    300       0.0002         0.0001        309            7
+   1000       0.0006         0.0002       1015            4
+   3000       0.0021         0.0007       3064            6
+
+$ python -m unittest -v
+test_cases (test_earley.TestKnownCases.test_cases) ... ok
+test_radix_uses_fewer_items (test_earley.TestKnownCases.test_radix_uses_fewer_items) ... ok
+test_epsilon_grammar (test_earley.TestNullable.test_epsilon_grammar) ... ok
+test_no_epsilon (test_earley.TestNullable.test_no_epsilon) ... ok
+test_phrase_grammar_accepts_its_rules (test_earley.TestRandomAgreement.test_phrase_grammar_accepts_its_rules) ... ok
+test_random (test_earley.TestRandomAgreement.test_random) ... ok
+test_prefix_sharing (test_earley.TestTree.test_prefix_sharing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.028s
+
+OK
