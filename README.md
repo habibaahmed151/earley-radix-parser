@@ -32,7 +32,7 @@ and COMPLETE fires when `node.is_end` is true.
 
 ## How to run
 
-Python 3.8+ and the standard library only (no `requirements.txt` needed).
+Python 3.8+ and the standard library only (`requirements.txt` is included but lists no external packages).
 
 ```bash
 python earley_radix.py --tests     # 14 known cases, both parsers must agree
@@ -84,5 +84,7 @@ Full output of every command is in [`sample_output.txt`](sample_output.txt).
 earley_radix.py     implementation, known test cases, demo, benchmark
 test_earley.py      unit tests (unittest)
 sample_output.txt   outputs of all commands
+requirements.txt    no external packages (standard library only)
+.gitignore
 README.md
 ```
